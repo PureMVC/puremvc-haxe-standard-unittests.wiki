@@ -1,7 +1,7 @@
 ## [PureMVC](http://puremvc.github.com/) [Haxe](https://github.com/PureMVC/puremvc-haxe-standard-framework/wiki) Standard Unit Tests
 These are the unit tests for the current PureMVC Standard Framework for Haxe.
 
-* [Discussion](http://forums.puremvc.org/index.php?topic=931.msg4265)
+* [Discussion](http://forums.puremvc.org/index.php?topic=2047.0)
 * [Live Unit Tests (Target: Flash 6..9)](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Haxe/UnitTests/indexFl.html&desc=PureMVC%20Haxe%20Standard%20Unit%20Tests%20Target:%20Flash)
 * [Live Unit Tests (Target: JavaScript)](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Haxe/UnitTests/indexJs.html&desc=PureMVC%20Haxe%20Standard%20Unit%20Tests%20Target:%20JavaScript)
 
