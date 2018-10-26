@@ -1,18 +1,30 @@
-## [PureMVC](http://puremvc.github.com/) [Haxe](https://github.com/PureMVC/puremvc-haxe-standard-framework/wiki) Standard Unit Tests
-These are the unit tests for the current PureMVC Standard Framework for Haxe.
+## [PureMVC](http://puremvc.github.com/) Haxe Standard Framework
+PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is a Haxe port of the [AS3 reference implementation of the Standard Version](https://github.com/PureMVC/puremvc-as3-standard-framework/wiki). It does not support modular programming since it uses [Singleton](http://en.wikipedia.org/wiki/Singleton_pattern)s as Core actors rather than the [Multiton](http://en.wikipedia.org/wiki/Multiton)s used in the [MultiCore](https://github.com/PureMVC/puremvc-haxe-multicore-framework/wiki/) Version.
 
-* [Discussion](http://forums.puremvc.org/index.php?topic=2047.0)
-* [Live Unit Tests (Target: Flash 6..9)](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Haxe/UnitTests/indexFl.html&desc=PureMVC%20Haxe%20Standard%20Unit%20Tests%20Target:%20Flash)
-* [Live Unit Tests (Target: JavaScript)](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/Haxe/UnitTests/indexJs.html&desc=PureMVC%20Haxe%20Standard%20Unit%20Tests%20Target:%20JavaScript)
+* [API Docs](http://puremvc.org/pages/docs/Haxe/standard/docs/)
+* [Unit Tests](https://github.com/PureMVC/puremvc-haxe-standard-unittests/wiki)
+* [Discussion](http://forums.puremvc.org/index.php?board=56.0)
+* [Overview Presentation](http://puremvc.tv/#P100)
+
+## Demos
+* [Multi-platform Communications](https://github.com/PureMVC/puremvc-haxe-demo-js-flash-multiplatformcomm/wiki)
+* [Simple Admin](https://github.com/PureMVC/puremvc-haxe-demo-js-flash-simpleadmin/wiki)
+* [Stop Watch](https://github.com/PureMVC/puremvc-haxe-demo-xinf-stopwatch/wiki)
+
+## Utilities
+* [Async Command](https://github.com/PureMVC/puremvc-haxe-util-asynccommand/wiki)
+* [Async Stub](https://github.com/PureMVC/puremvc-haxe-util-async-stub/wiki)
+* [State Machine](https://github.com/PureMVC/puremvc-haxe-util-statemachine/wiki)
+* [Undo](https://github.com/PureMVC/puremvc-haxe-util-undo/wiki)
 
 ## Status
-Production - [Version 1.1.2](https://github.com/PureMVC/puremvc-haxe-standard-unittests/blob/master/VERSION)
+Production - [Version 1.3](https://github.com/PureMVC/puremvc-haxe-standard-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
-* [haxe](http://en.wikipedia.org/wiki/haxe)
+* [Haxe](http://en.wikipedia.org/wiki/Haxe)
 
 ## License
-* PureMVC Standard Framework for Haxe (Ported) - Copyright © 2008 Marco Secchi
+* PureMVC Standard Framework for Haxe (Ported) - Copyright © 2007, 2008 Marco Secchi
 * PureMVC - Copyright © 2006-2012 Futurescale, Inc.
 * All rights reserved.
 
